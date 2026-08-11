@@ -1,0 +1,34 @@
+.git
+.idea
+.ai
+.agents
+.codex
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+.env
+log/
+outputs/
+scripts/outputs/
+evaluator/log/
+*.tar
+*.tar.gz
+docker-package/*.tar
+docker-package/*.tar.gz
+
+# Runtime/generated data. Keep the base image focused on the Python/CUDA environment.
+vectorstore/
+static/
+evaluator/QA_eval/*.csv
+evaluator/QA_eval/*.jsonl
+evaluator/RHR_eval/*.csv
+evaluator/RHR_eval/*.json
+
+# Keep wheels in the build context because Dockerfile.base installs flash_attn from wheels/.
+!wheels/
+!wheels/*.whl
+!wheels/.gitkeep
+
+# Optional conda environment snapshot used by docker-package/Dockerfile.conda-env.
+!docker-package/flash_attn_env.tar.gz

@@ -1,0 +1,17 @@
+vectorstore/
+__pycache__
+**/__pycache__/
+*.py[cod]
+static/
+.idea/
+.env
+log/
+*.tar
+*.tar.gz
+.pytest_cache/
+outputs/
+scripts/outputs/
+evaluator/log/
+wheels/
+.agents
+.codex
